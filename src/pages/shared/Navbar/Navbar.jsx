@@ -29,6 +29,28 @@ const Navbar = () => {
           About Me
         </Link>
       </li>
+      <li>
+        <Link
+          to="education"
+          spy={true}
+          smooth={true}
+          offset={-70}
+          duration={500}
+          activeClass="active-link">
+          Education
+        </Link>
+      </li>
+      <li>
+        <Link
+          to="leadership"
+          spy={true}
+          smooth={true}
+          offset={-70}
+          duration={500}
+          activeClass="active-link">
+          Leadership & Volunteering
+        </Link>
+      </li>
     </>
   );
     return (

@@ -1,4 +1,5 @@
 import React from 'react';
+import picture from '../../../assets/B612_20230516_184156_796.jpg'
 
 const About = () => {
     return (
@@ -22,7 +23,7 @@ const About = () => {
                         <div className="relative group">
                             <div className="absolute -inset-1 bg-gradient-to-r from-primary to-secondary rounded-2xl blur opacity-25 group-hover:opacity-50 transition duration-1000"></div>
                             <img 
-                                src="YOUR_IMAGE_URL_HERE" // এখানে আপনার ছবির পাথ দিন
+                                src={picture} // এখানে আপনার ছবির পাথ দিন
                                 alt="Nahid Khan Niloy"
                                 className="relative rounded-2xl w-80 h-96 object-cover shadow-2xl transition duration-500 transform group-hover:scale-[1.02]"
                             />
@@ -41,7 +42,7 @@ const About = () => {
                                 My academic journey focuses on analyzing the complex interplay between economic growth and environmental sustainability, with a specific focus on climate policy and carbon reduction strategies.
                             </p>
                             <p>
-                                Complementing my analytical background, I serve as a <strong>Product Analyst at Econology Magazine</strong>, where I manage web operations and optimize digital product performance.
+                                Complementing my analytical background, I serve as a <strong>Product Analyst & Developer at Econology Magazine</strong>, where I manage web operations and optimize digital product performance.
                             </p>
                             <p>
                                 To further bridge the gap between data and user experience, I have successfully completed a <strong>React Frontend Development certification from Programming Hero</strong>, mastering the art of building scalable, responsive, and high-performance web applications.
@@ -52,15 +53,15 @@ const About = () => {
                         </div>
 
                         {/* Stats / Skill Tags */}
-                        <div className="mt-8 flex flex-wrap gap-2">
+                        {/* <div className="mt-8 flex flex-wrap gap-2">
                             <div className="badge badge-primary badge-outline p-4">Environmental Economics</div>
                             <div className="badge badge-secondary badge-outline p-4">React.js</div>
                             <div className="badge badge-accent badge-outline p-4">MERN Stack</div>
                             <div className="badge badge-ghost badge-outline p-4">Data Analysis</div>
-                        </div>
+                        </div> */}
                         
                         <div className="mt-10">
-                            <button className="btn btn-primary px-8">View My Work</button>
+                            <button className="btn btn-primary px-8">Download My Resume</button>
                         </div>
                     </div>
 
